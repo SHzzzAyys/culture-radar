@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:00:31+00:00",
+  "updatedAt": "2026-11-29T16:03:23+00:00",
   "tickers": [
     "CRM",
     "NOW",
@@ -594,7 +594,7 @@
     "DDOG": {
       "marketCap": "$59.8B",
       "revenue": "$4.3B",
-      "pe": "230",
+      "pe": "221",
       "revGrowth": "+35%",
       "employees": "8K",
       "price": "$165.75",
@@ -1018,7 +1018,7 @@
       "priceCurrency": "USD"
     },
     "MDB": {
-      "marketCap": "$25.7B",
+      "marketCap": "$25.8B",
       "revenue": "$2.8B",
       "pe": "439",
       "revGrowth": "+30%",
@@ -1730,7 +1730,7 @@
     "QCOM": {
       "marketCap": "$191.8B",
       "revenue": "$43.1B",
-      "pe": "14",
+      "pe": "13",
       "revGrowth": "-8%",
       "employees": "57K",
       "price": "$179.27",
@@ -2440,7 +2440,7 @@
     "KLAC": {
       "marketCap": "$183.5B",
       "revenue": "$14.5B",
-      "pe": "31",
+      "pe": "35",
       "revGrowth": "+29%",
       "employees": "17K",
       "price": "$140.86",
