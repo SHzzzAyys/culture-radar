@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:05:19+00:00",
+  "updatedAt": "2026-12-03T08:46:53+00:00",
   "tickers": [
     "CRM",
     "NOW",
@@ -24,17 +24,16 @@
   ],
   "companies": {
     "CRM": {
-      "marketCap": "$160.1B",
+      "marketCap": "$158.3B",
       "revenue": "$43.9B",
       "pe": "18",
       "revGrowth": "+11%",
       "employees": "83K",
-      "price": "$194.49",
-      "change30dPct": "-15.1%",
-      "change90dPct": "-24.6%",
-      "change30dRaw": -15.1328677195411,
+      "price": "$192.37",
+      "change30dPct": "-14.9%",
+      "change90dPct": "-25.1%",
+      "change30dRaw": -14.948270693004595,
       "priceHistory": [
-        200.84,
         190.61,
         188.75,
         185.66,
@@ -160,22 +159,22 @@
         197.21,
         198.21,
         193.56,
-        194.49
+        194.49,
+        192.37
       ],
       "priceCurrency": "USD"
     },
     "NOW": {
-      "marketCap": "$94.0B",
+      "marketCap": "$93.5B",
       "revenue": "$15.4B",
       "pe": "65",
       "revGrowth": "+20%",
       "employees": "29K",
-      "price": "$90.58",
-      "change30dPct": "-13.8%",
-      "change90dPct": "-36.6%",
-      "change30dRaw": -13.831811772855108,
+      "price": "$90.04",
+      "change30dPct": "-15.1%",
+      "change90dPct": "-34.1%",
+      "change30dRaw": -15.064617393536627,
       "priceHistory": [
-        127.65,
         117.9,
         119.36,
         112.45,
@@ -301,22 +300,22 @@
         92.16,
         92.8,
         90.68,
-        90.58
+        90.58,
+        90.04
       ],
       "priceCurrency": "USD"
     },
     "WDAY": {
-      "marketCap": "$41.2B",
+      "marketCap": "$41.9B",
       "revenue": "$10.4B",
-      "pe": "35",
+      "pe": "36",
       "revGrowth": "+11%",
       "employees": "21K",
-      "price": "$173.20",
-      "change30dPct": "-12.4%",
-      "change90dPct": "-12.7%",
-      "change30dRaw": -12.445662452951678,
+      "price": "$176.15",
+      "change30dPct": "-11.1%",
+      "change90dPct": "-12.3%",
+      "change30dRaw": -11.093731612901635,
       "priceHistory": [
-        148.88,
         146.9,
         147.91,
         144.28,
@@ -442,22 +441,22 @@
         180.44,
         181.93,
         177.6,
-        173.2
+        173.2,
+        176.15
       ],
       "priceCurrency": "USD"
     },
     "SNOW": {
-      "marketCap": "$105.7B",
+      "marketCap": "$105.4B",
       "revenue": "$5.4B",
       "pe": "—",
       "revGrowth": "+35%",
       "employees": "9K",
-      "price": "$299.72",
-      "change30dPct": "-2.1%",
-      "change90dPct": "-6.3%",
-      "change30dRaw": -2.0778834391581236,
+      "price": "$298.75",
+      "change30dPct": "+2.8%",
+      "change90dPct": "-2.3%",
+      "change30dRaw": 2.7762513855640103,
       "priceHistory": [
-        261.14,
         241.28,
         244.18,
         238.26,
@@ -583,22 +582,22 @@
         267.72,
         276.29,
         291.21,
-        299.72
+        299.72,
+        298.75
       ],
       "priceCurrency": "USD"
     },
     "DDOG": {
-      "marketCap": "$66.7B",
+      "marketCap": "$67.9B",
       "revenue": "$4.3B",
-      "pe": "257",
+      "pe": "261",
       "revGrowth": "+35%",
       "employees": "8K",
-      "price": "$184.87",
-      "change30dPct": "-21.4%",
-      "change90dPct": "-17.4%",
-      "change30dRaw": -21.42219927743373,
+      "price": "$188.00",
+      "change30dPct": "-13.0%",
+      "change90dPct": "-10.1%",
+      "change30dRaw": -13.00324169822339,
       "priceHistory": [
-        269.13,
         250.33,
         243.6,
         234.11,
@@ -724,22 +723,22 @@
         158.25,
         165.75,
         170.86,
-        184.87
+        184.87,
+        188.0
       ],
       "priceCurrency": "USD"
     },
     "HUBS": {
-      "marketCap": "$9.8B",
+      "marketCap": "$9.9B",
       "revenue": "$3.6B",
-      "pe": "48",
+      "pe": "49",
       "revGrowth": "+17%",
       "employees": "9K",
-      "price": "$200.07",
-      "change30dPct": "-14.8%",
-      "change90dPct": "-20.3%",
-      "change30dRaw": -14.816702225248235,
+      "price": "$201.78",
+      "change30dPct": "-13.6%",
+      "change90dPct": "-17.8%",
+      "change30dRaw": -13.580883964129919,
       "priceHistory": [
-        240.16,
         222.45,
         220.37,
         212.64,
@@ -865,22 +864,22 @@
         210.21,
         207.45,
         198.99,
-        200.07
+        200.07,
+        201.78
       ],
       "priceCurrency": "USD"
     },
     "TEAM": {
-      "marketCap": "$36.8B",
+      "marketCap": "$36.5B",
       "revenue": "$6.9B",
-      "pe": "443",
+      "pe": "439",
       "revGrowth": "+24%",
       "employees": "13K",
-      "price": "$146.13",
-      "change30dPct": "-23.8%",
-      "change90dPct": "-21.9%",
-      "change30dRaw": -23.779467998964066,
+      "price": "$144.77",
+      "change30dPct": "-22.6%",
+      "change90dPct": "-22.4%",
+      "change30dRaw": -22.615991631645592,
       "priceHistory": [
-        109.1,
         101.53,
         101.5,
         99.47,
@@ -1006,22 +1005,22 @@
         144.39,
         145.95,
         144.98,
-        146.13
+        146.13,
+        144.77
       ],
       "priceCurrency": "USD"
     },
     "MDB": {
-      "marketCap": "$27.0B",
+      "marketCap": "$21.8B",
       "revenue": "$2.8B",
-      "pe": "454",
+      "pe": "182",
       "revGrowth": "+30%",
       "employees": "6K",
-      "price": "$336.00",
-      "change30dPct": "-4.8%",
-      "change90dPct": "-22.6%",
-      "change30dRaw": -4.805074757952177,
+      "price": "$270.88",
+      "change30dPct": "-18.0%",
+      "change90dPct": "-27.8%",
+      "change30dRaw": -18.021968075821537,
       "priceHistory": [
-        398.46,
         368.32,
         380.18,
         350.74,
@@ -1147,22 +1146,22 @@
         313.53,
         320.12,
         327.89,
-        336.0
+        336.0,
+        270.88
       ],
       "priceCurrency": "USD"
     },
     "NVDA": {
-      "marketCap": "$3.78T",
+      "marketCap": "$3.66T",
       "revenue": "$361.8B",
       "pe": "16",
       "revGrowth": "+103%",
       "employees": "42K",
-      "price": "$156.67",
-      "change30dPct": "-23.4%",
-      "change90dPct": "-27.9%",
-      "change30dRaw": -23.441165639062078,
+      "price": "$151.72",
+      "change30dPct": "-24.9%",
+      "change90dPct": "-32.4%",
+      "change30dRaw": -24.913390550394787,
       "priceHistory": [
-        222.82,
         214.75,
         218.66,
         205.1,
@@ -1288,22 +1287,22 @@
         149.3,
         150.49,
         152.55,
-        156.67
+        156.67,
+        151.72
       ],
       "priceCurrency": "USD"
     },
     "AMD": {
-      "marketCap": "$767.5B",
+      "marketCap": "$757.6B",
       "revenue": "$45.4B",
-      "pe": "99",
+      "pe": "98",
       "revGrowth": "+45%",
       "employees": "31K",
-      "price": "$463.70",
-      "change30dPct": "-8.1%",
-      "change90dPct": "+0.9%",
-      "change30dRaw": -8.14183371232442,
+      "price": "$457.75",
+      "change30dPct": "-1.9%",
+      "change90dPct": "+0.2%",
+      "change30dRaw": -1.9471331525140911,
       "priceHistory": [
-        521.54,
         542.52,
         523.2,
         466.38,
@@ -1429,22 +1428,22 @@
         406.03,
         424.54,
         427.78,
-        463.7
+        463.7,
+        457.75
       ],
       "priceCurrency": "USD"
     },
     "INTC": {
-      "marketCap": "$332.4B",
+      "marketCap": "$321.6B",
       "revenue": "$59.9B",
       "pe": "—",
       "revGrowth": "+21%",
       "employees": "81K",
-      "price": "$62.54",
-      "change30dPct": "-4.9%",
-      "change90dPct": "-29.7%",
-      "change30dRaw": -4.896595371199153,
+      "price": "$60.50",
+      "change30dPct": "+0.9%",
+      "change90dPct": "-32.8%",
+      "change30dRaw": 0.8837731674314231,
       "priceHistory": [
-        107.93,
         112.71,
         111.78,
         99.17,
@@ -1570,22 +1569,22 @@
         54.47,
         57.4,
         59.2,
-        62.54
+        62.54,
+        60.5
       ],
       "priceCurrency": "USD"
     },
     "MU": {
-      "marketCap": "$830.3B",
+      "marketCap": "$816.6B",
       "revenue": "$133.2B",
-      "pe": "9",
+      "pe": "10",
       "revGrowth": "+379%",
       "employees": "61K",
-      "price": "$731.58",
-      "change30dPct": "-17.3%",
-      "change90dPct": "-21.6%",
-      "change30dRaw": -17.31129765073215,
+      "price": "$719.51",
+      "change30dPct": "-13.7%",
+      "change90dPct": "-24.7%",
+      "change30dRaw": -13.68538651070299,
       "priceHistory": [
-        1064.1,
         1079.57,
         996.0,
         864.01,
@@ -1711,22 +1710,22 @@
         601.25,
         646.95,
         690.46,
-        731.58
+        731.58,
+        719.51
       ],
       "priceCurrency": "USD"
     },
     "QCOM": {
-      "marketCap": "$182.6B",
+      "marketCap": "$178.3B",
       "revenue": "$43.1B",
       "pe": "13",
       "revGrowth": "-8%",
       "employees": "57K",
-      "price": "$170.67",
-      "change30dPct": "+3.6%",
-      "change90dPct": "+2.4%",
-      "change30dRaw": 3.568180789110631,
+      "price": "$166.60",
+      "change30dPct": "+2.8%",
+      "change90dPct": "-2.0%",
+      "change30dRaw": 2.788748902639071,
       "priceHistory": [
-        240.84,
         250.01,
         242.57,
         215.94,
@@ -1852,22 +1851,22 @@
         168.66,
         179.27,
         170.73,
-        170.67
+        170.67,
+        166.6
       ],
       "priceCurrency": "USD"
     },
     "AMAT": {
-      "marketCap": "$274.2B",
+      "marketCap": "$262.9B",
       "revenue": "$34.4B",
-      "pe": "27",
+      "pe": "26",
       "revGrowth": "+53%",
       "employees": "42K",
-      "price": "$345.56",
-      "change30dPct": "-11.4%",
-      "change90dPct": "-21.8%",
-      "change30dRaw": -11.415314208859028,
+      "price": "$331.23",
+      "change30dPct": "-11.6%",
+      "change90dPct": "-24.5%",
+      "change30dRaw": -11.561153428055459,
       "priceHistory": [
-        490.05,
         500.77,
         501.7,
         453.01,
@@ -1993,22 +1992,22 @@
         311.18,
         322.04,
         331.63,
-        345.56
+        345.56,
+        331.23
       ],
       "priceCurrency": "USD"
     },
     "LRCX": {
-      "marketCap": "$258.8B",
+      "marketCap": "$248.7B",
       "revenue": "$26.1B",
-      "pe": "31",
+      "pe": "30",
       "revGrowth": "+54%",
       "employees": "24K",
-      "price": "$207.14",
-      "change30dPct": "-13.4%",
-      "change90dPct": "-28.6%",
-      "change30dRaw": -13.37041576642407,
+      "price": "$199.11",
+      "change30dPct": "-12.5%",
+      "change90dPct": "-30.9%",
+      "change30dRaw": -12.502196015763566,
       "priceHistory": [
-        334.41,
         343.71,
         336.41,
         303.28,
@@ -2134,22 +2133,22 @@
         185.01,
         192.69,
         198.08,
-        207.14
+        207.14,
+        199.11
       ],
       "priceCurrency": "USD"
     },
     "OKTA": {
-      "marketCap": "$36.1B",
+      "marketCap": "$36.8B",
       "revenue": "$3.1B",
-      "pe": "124",
+      "pe": "127",
       "revGrowth": "+11%",
       "employees": "6K",
-      "price": "$206.28",
-      "change30dPct": "-0.9%",
-      "change90dPct": "+23.9%",
-      "change30dRaw": -0.9412248665790268,
+      "price": "$210.34",
+      "change30dPct": "+13.8%",
+      "change90dPct": "+28.9%",
+      "change30dRaw": 13.777249901779843,
       "priceHistory": [
-        135.32,
         124.65,
         123.48,
         118.72,
@@ -2275,22 +2274,22 @@
         201.77,
         207.46,
         216.2,
-        206.28
+        206.28,
+        210.34
       ],
       "priceCurrency": "USD"
     },
     "TWLO": {
-      "marketCap": "$29.7B",
+      "marketCap": "$30.0B",
       "revenue": "$5.8B",
-      "pe": "23",
+      "pe": "24",
       "revGrowth": "+20%",
       "employees": "6K",
-      "price": "$191.81",
-      "change30dPct": "-6.4%",
-      "change90dPct": "-16.1%",
-      "change30dRaw": -6.447837535683599,
+      "price": "$194.10",
+      "change30dPct": "-6.5%",
+      "change90dPct": "-14.4%",
+      "change30dRaw": -6.502889982223071,
       "priceHistory": [
-        229.3,
         227.26,
         236.64,
         225.99,
@@ -2416,22 +2415,22 @@
         180.79,
         185.61,
         187.48,
-        191.81
+        191.81,
+        194.1
       ],
       "priceCurrency": "USD"
     },
     "KLAC": {
-      "marketCap": "$198.9B",
+      "marketCap": "$191.5B",
       "revenue": "$14.5B",
-      "pe": "33",
+      "pe": "37",
       "revGrowth": "+29%",
       "employees": "17K",
-      "price": "$152.66",
-      "change30dPct": "-3.3%",
-      "change90dPct": "-10.7%",
-      "change30dRaw": -3.3246785372975984,
+      "price": "$146.96",
+      "change30dPct": "-4.0%",
+      "change90dPct": "-14.7%",
+      "change30dRaw": -4.0167160028530375,
       "priceHistory": [
-        204.52,
         212.51,
         213.11,
         192.92,
@@ -2557,22 +2556,22 @@
         134.2,
         140.86,
         145.97,
-        152.66
+        152.66,
+        146.96
       ],
       "priceCurrency": "USD"
     },
     "TSLA": {
       "marketCap": "$1.68T",
       "revenue": "$103.6B",
-      "pe": "466",
+      "pe": "467",
       "revGrowth": "-0%",
       "employees": "135K",
-      "price": "$424.46",
-      "change30dPct": "+6.2%",
-      "change90dPct": "+19.2%",
-      "change30dRaw": 6.165427089619446,
+      "price": "$424.59",
+      "change30dPct": "+5.1%",
+      "change90dPct": "+18.9%",
+      "change30dRaw": 5.143377900292112,
       "priceHistory": [
-        423.74,
         423.7,
         418.45,
         391.0,
@@ -2698,22 +2697,22 @@
         380.14,
         400.0,
         413.73,
-        424.46
+        424.46,
+        424.59
       ],
       "priceCurrency": "USD"
     },
     "TSM": {
-      "marketCap": "TWD 1.96T",
+      "marketCap": "TWD 1.92T",
       "revenue": "TWD 4.94T",
       "pe": "24",
       "revGrowth": "+51%",
       "employees": "77K",
-      "price": "TWD 378.32",
-      "change30dPct": "-6.8%",
-      "change90dPct": "-8.6%",
-      "change30dRaw": -6.847560442282086,
+      "price": "TWD 370.61",
+      "change30dPct": "-7.0%",
+      "change90dPct": "-10.8%",
+      "change30dRaw": -7.029079393932525,
       "priceHistory": [
-        446.69,
         436.69,
         444.92,
         415.17,
@@ -2839,7 +2838,8 @@
         342.34,
         353.34,
         365.37,
-        378.32
+        378.32,
+        370.61
       ],
       "priceCurrency": "TWD"
     }
