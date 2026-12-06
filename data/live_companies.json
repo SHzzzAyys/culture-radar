@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:09:42+00:00",
+  "updatedAt": "2026-12-06T16:12:31+00:00",
   "tickers": [
     "CRM",
     "NOW",
@@ -447,7 +447,7 @@
       "priceCurrency": "USD"
     },
     "SNOW": {
-      "marketCap": "$103.4B",
+      "marketCap": "$104.4B",
       "revenue": "$6.0B",
       "pe": "—",
       "revGrowth": "+43%",
