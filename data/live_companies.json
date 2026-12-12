@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:15:40+00:00",
+  "updatedAt": "2026-12-12T22:57:28+00:00",
   "tickers": [
     "CRM",
     "NOW",
@@ -872,7 +872,7 @@
     "TEAM": {
       "marketCap": "$30.8B",
       "revenue": "$6.9B",
-      "pe": "382",
+      "pe": "394",
       "revGrowth": "+24%",
       "employees": "13K",
       "price": "$122.23",
@@ -1859,7 +1859,7 @@
     "AMAT": {
       "marketCap": "$245.9B",
       "revenue": "$34.4B",
-      "pe": "26",
+      "pe": "25",
       "revGrowth": "+53%",
       "employees": "42K",
       "price": "$309.87",
