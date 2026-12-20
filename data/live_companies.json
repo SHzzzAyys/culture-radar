@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:59:18+00:00",
+  "updatedAt": "2026-12-20T13:05:42+00:00",
   "tickers": [
     "CRM",
     "NOW",
@@ -308,7 +308,7 @@
     "WDAY": {
       "marketCap": "$39.0B",
       "revenue": "$10.4B",
-      "pe": "33",
+      "pe": "34",
       "revGrowth": "+11%",
       "employees": "21K",
       "price": "$164.01",
@@ -2141,7 +2141,7 @@
     "OKTA": {
       "marketCap": "$39.2B",
       "revenue": "$3.2B",
-      "pe": "122",
+      "pe": "100",
       "revGrowth": "+12%",
       "employees": "6K",
       "price": "$223.88",
